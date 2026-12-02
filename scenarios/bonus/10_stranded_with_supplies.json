@@ -1,0 +1,14 @@
+{
+  "name": "Supplies collected but the raft is on the riverbank",
+  "expected_solvable": false,
+  "state": {
+    "location": "island",
+    "wood": 2,
+    "rope": 1,
+    "store_wood": 0,
+    "store_rope": 0,
+    "bridge_usable": false,
+    "raft_location": "riverbank",
+    "supplies_collected": true
+  }
+}
