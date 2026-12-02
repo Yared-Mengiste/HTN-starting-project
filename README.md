@@ -37,6 +37,3 @@ Camp and riverbank are directly connected. To cross between riverbank and island
 | `cross_raft` | At riverbank or island with the raft on the same side | Move the character and raft to the opposite side |
 | `collect_supplies` | On the island with at least 1 rope and supplies still to collect | Mark supplies collected and keep the rope |
 
-Start with the step-by-step code walkthrough if AI planning is new to you. [Beginner guide](BEGINNER_GUIDE.md)
-
-See the task hierarchy, scenario comparison, and a worked backtracking trace in [explanation.md](explanation.md).
